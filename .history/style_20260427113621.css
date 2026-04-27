@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f0f0f0;
+}
+
+header {
+    background-color: white;
+    padding: 10px 20px;
+}
+
+/* Banner Styling */
+.banner img {
+    width: 100%;
+    height: 50%;
+    display: block;
+}
+
+/* Navigation menggunakan Flexbox */
+nav {
+    background-color: #999;
+    padding: 10px 50px;
+}
+
+nav ul {
+    display: flex;
+    justify-content: flex-end; /* Menyejajarkan menu ke kanan */
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* Main Container menggunakan Flexbox untuk 2 Kolom */
+.container {
+    display: flex;
+    min-height: 300px;
+}
+
+/* Kolom Kiri: Biodata */
+.biodata {
+    flex: 1; /* Mengambil 1 bagian */
+    background-color: #99cccc;
+    padding: 20px;
+}
+
+.profile-pic {
+    width: 150px;
+    height: 150px;
+    margin: 10px 0;
+    border: 2px solid white;
+}
+
+/* Kolom Kanan: Pengalaman Kerja */
+.pengalaman {
+    flex: 2; /* Mengambil 2 bagian (lebih lebar) */
+    background-color: white;
+    padding: 20px;
+}
+
+/* Tabel Styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    font-size: 13px;
+}
+
+th {
+    background-color: #76c0c1;
+    text-align: left;
+    padding: 8px;
+}
+
+td {
+    padding: 8px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Footer */
+footer {
+    background-color: #999;
+    color: #333;
+    text-align: center;
+    padding: 15px;
+    font-size: 11px;
+}
